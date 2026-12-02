@@ -1,5 +1,4 @@
-setwd("~/Desktop/Coursework_files")
-getwd()
+# Run from the repository root.
 
 # Data preparation
 
@@ -22,14 +21,14 @@ library(ROSE)
 # Data import and preparation 
 # Read all the data we will be using.
 
-airports <- read.csv("./dataverse_files/airports.csv", sep=",", header = TRUE)
-carriers <- read.csv("./dataverse_files/carriers.csv", sep=",", header = TRUE)
-planes <- read.csv("./dataverse_files/plane-data.csv", sep=",", header = TRUE)
-variable_descriptions <- read.csv("/Users/sangbin/Desktop/Coursework_files/dataverse_files/variable-descriptions.csv",sep=",", header = TRUE)
+airports <- read.csv("data files/airports.csv", sep=",", header = TRUE)
+carriers <- read.csv("data files/carriers.csv", sep=",", header = TRUE)
+planes <- read.csv("data files/plane-data.csv", sep=",", header = TRUE)
+variable_descriptions <- read.csv("data files/variable-descriptions.csv",sep=",", header = TRUE)
 
-df_03 <- read.csv("./dataverse_files/2003.csv.bz2", sep=",", header = TRUE)
-df_04 <- read.csv("./dataverse_files/2004.csv.bz2", sep=",", header = TRUE)
-df_05 <- read.csv("./dataverse_files/2005.csv.bz2", sep=",", header = TRUE)
+df_03 <- read.csv("data files/2003.csv.bz2", sep=",", header = TRUE)
+df_04 <- read.csv("data files/2004.csv.bz2", sep=",", header = TRUE)
+df_05 <- read.csv("data files/2005.csv.bz2", sep=",", header = TRUE)
 
 # Concatenate all the flight detail dataset into one dataset.
 df <- rbind(df_03, df_04, df_05)
